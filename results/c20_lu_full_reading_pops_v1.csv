@@ -1,0 +1,8 @@
+pop,label,N,group_A,share_A
+temp99,balanced,49999,25000,0.5
+temp76,25%,49998,12500,0.25
+temp75,10%,49996,5000,0.1
+temp73,"5%, mixed ties",49999,2500,0.05
+temp72,"5%, few ties",49996,2500,0.05
+temp96,"3%, mixed ties",49995,1500,0.03
+temp95,"3%, few ties",49993,1500,0.03

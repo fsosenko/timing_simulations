@@ -1,0 +1,69 @@
+{
+ "what_this_is": "A reduced file, not the timing profile of the real study. Two things in it are from the real study: the start times of the six seeds (seeds.start_days, in days from the start) and the clock hour at which the study began (inputs.origin_hour). Every other number is MADE UP, so that the programs can start: flat activity over the 24 hours and delays from an exponential distribution. The growing-model cells take only the two real things from this file. A slowing-model cell run with this file is NOT a cell of the paper.",
+ "inputs": {
+  "origin_hour": 10.627222222222223
+ },
+ "seeds": {
+  "start_days": [
+   0.0,
+   0.028,
+   0.048,
+   0.075,
+   0.092,
+   0.11
+  ]
+ },
+ "activity_weights": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "delays_followed_active": {
+  "quantiles": {
+   "0.05": 0.051293,
+   "0.1": 0.105361,
+   "0.2": 0.223144,
+   "0.3": 0.356675,
+   "0.4": 0.510826,
+   "0.5": 0.693147,
+   "0.6": 0.916291,
+   "0.7": 1.203973,
+   "0.8": 1.609438,
+   "0.9": 2.302585,
+   "0.95": 2.995732
+  },
+  "cdf": {
+   "0.01": 0.00995,
+   "0.03": 0.029554,
+   "0.2": 0.181269,
+   "0.6": 0.451188,
+   "1.0": 0.632121,
+   "2.0": 0.864665,
+   "4.0": 0.981684
+  }
+ },
+ "tail_long": {
+  "mean_excess_beyond_H": 1.0
+ }
+}
